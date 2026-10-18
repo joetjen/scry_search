@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Licensed under the Apache License 2.0 (`Apache-2.0`); it was MIT.
+
 ### Added
 
 - Initial project scaffold: `mix.exs` (app `:scry_search`, `{:scry_core, path: "../scry_core"}` + direct `ichor`/`ichor_runtime` dependencies since this package does its own grammar parsing/analysis/dispatch, matching every other kind package's own precedent), `.credo.exs`/`.formatter.exs`/`.tool-versions`, `AGENTS.md`/`CLAUDE.md`.
